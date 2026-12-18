@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+.dev.vars*
+*.log
+*.pem
+*.key
+*.zip
+TrioLeague.json
